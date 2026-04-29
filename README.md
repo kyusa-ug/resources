@@ -4,9 +4,9 @@ This repository contains design assets and documentation for the Kyusa project.
 
 ## Repository Structure
 
-- `images/`: Contains various UI/UX design assets, including:
-  - `booking side modals/`: UI components for the booking interface.
-  - `service platform modals/`: UI components for the service platform.
+- `images/`: Contains various Mind maps , including:
+  - `booking side modals/`: Mind maps for the booking interface.
+  - `service platform modals/`: Mind maps for the service platform.
   - `schema/`: Database or application architecture diagrams.
   - `f1/`: Additional project assets.
 - `pdf/`: Contains project documentation and breakdown guides:
@@ -21,6 +21,10 @@ Clone the repository to access the assets:
 ```bash
 git clone <repository-url>
 ```
+
+## License
+
+This project is licensed under the Creative Commons Attribution 4.0 International License - see the [LICENSE](LICENSE) file for details.
 
 ## Security
 
